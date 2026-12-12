@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahanrip91.github.io/rgb-tech/sitemap.xml
