@@ -88,3 +88,6 @@ body:before,.ambient,.grain,#particle-field{display:none!important}
 .button,.icon-btn,.lang-btn,.menu-toggle,.nav-link{transition:background-color .16s ease,border-color .16s ease,color .16s ease}
 @media(max-width:760px){.hero{min-height:0;padding-block:54px 58px;grid-template-columns:1fr;gap:14px}.hero-stage{height:min(78vw,340px);margin-top:4px}.hero h1{letter-spacing:-1.2px}.section{padding-block:70px}.intro-band{padding-block:68px;gap:24px}.project-art{min-height:250px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+body.motion-off .hero h1 .accent,body.motion-off .rgb-cycle,body.motion-off .eyebrow .live{animation:none!important;background-position:50% 0!important;box-shadow:none!important}
+.icon-btn[aria-pressed="true"],.dock-btn[aria-pressed="true"]{border-color:rgba(95,210,160,.55)!important;color:#8ce5b5!important;background:rgba(95,210,160,.09)!important}
